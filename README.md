@@ -1,0 +1,14 @@
+# Depression Detection using Speech and Text
+
+A multimodal deep learning project for automatic depression detection
+from audio speech recordings and transcript text, based on the DAIC-WOZ dataset.
+
+## Overview
+
+This repository contains the research code for our BTP project on
+multimodal depression detection. We combine:
+- **Textual cues** — ALBERT-based transcript encoder
+- **Acoustic cues** — raw waveform feature extractor
+
+## Status
+> Work in progress — initial setup
