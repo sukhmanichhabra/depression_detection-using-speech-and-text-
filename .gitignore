@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.pth
+*.pt
+*.h5
+.DS_Store
+.env
+*.log
+data/DAIC-WOZ/
+saved_models/
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+.vscode/
