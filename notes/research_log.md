@@ -4,3 +4,6 @@
 - Reviewed AVEC 2017 baseline papers
 - Set up Python virtual environment
 - Installed PyTorch 2.0 and transformers
+
+- Explored DAIC-WOZ data structure
+- Confirmed split files available
