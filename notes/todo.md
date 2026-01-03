@@ -1,0 +1,7 @@
+# TODO List
+
+- [x] Set up environment
+- [x] Review baseline papers
+- [ ] Implement dataset loader
+- [ ] Build model skeleton
+- [ ] Run baseline experiments
