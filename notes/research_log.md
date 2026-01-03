@@ -7,3 +7,7 @@
 
 - Explored DAIC-WOZ data structure
 - Confirmed split files available
+
+## Jan 3, 2026
+- Reviewed 5 multimodal depression detection papers
+- Identified key features: MFCC, pitch, energy, pause duration
