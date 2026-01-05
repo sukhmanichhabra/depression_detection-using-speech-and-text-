@@ -15,3 +15,5 @@
 ## Jan 5, 2026
 - Started planning SBT-Net architecture
 - Decided on ALBERT for text encoder (lightweight vs BERT)
+
+- Architecture planning complete
