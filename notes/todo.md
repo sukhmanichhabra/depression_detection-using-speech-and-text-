@@ -5,3 +5,7 @@
 - [ ] Implement dataset loader
 - [ ] Build model skeleton
 - [ ] Run baseline experiments
+
+- [x] Plan architecture
+- [ ] Implement SemanticGating
+- [ ] Implement BG-TPA
