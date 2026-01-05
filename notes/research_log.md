@@ -11,3 +11,7 @@
 ## Jan 3, 2026
 - Reviewed 5 multimodal depression detection papers
 - Identified key features: MFCC, pitch, energy, pause duration
+
+## Jan 5, 2026
+- Started planning SBT-Net architecture
+- Decided on ALBERT for text encoder (lightweight vs BERT)
