@@ -9,3 +9,5 @@
 - [x] Plan architecture
 - [ ] Implement SemanticGating
 - [ ] Implement BG-TPA
+
+- [/] Implement DepressionDataset class
