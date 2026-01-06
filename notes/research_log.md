@@ -17,3 +17,7 @@
 - Decided on ALBERT for text encoder (lightweight vs BERT)
 
 - Architecture planning complete
+
+## Jan 6, 2026
+- Started dataset_loader.py skeleton
+- Decided on AlbertTokenizer for text preprocessing
