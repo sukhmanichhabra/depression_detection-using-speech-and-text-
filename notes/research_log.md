@@ -21,3 +21,5 @@
 ## Jan 6, 2026
 - Started dataset_loader.py skeleton
 - Decided on AlbertTokenizer for text preprocessing
+
+- Implemented __len__ and __getitem__ stubs
