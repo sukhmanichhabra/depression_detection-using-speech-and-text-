@@ -4,3 +4,8 @@
 - PHQ-8 binary label: >= 10 = depressed
 - Audio: 16kHz WAV files
 - Transcripts: Ellie-Participant CSV
+
+## Data Loading Strategy
+- Load transcript CSVs and concatenate Text column
+- Load audio with librosa at 16kHz
+- Cache feature vectors as .pt files
