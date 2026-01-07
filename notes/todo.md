@@ -11,3 +11,6 @@
 - [ ] Implement BG-TPA
 
 - [/] Implement DepressionDataset class
+
+- [x] Implement transcript loading
+- [x] Implement audio loading
