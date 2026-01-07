@@ -23,3 +23,7 @@
 - Decided on AlbertTokenizer for text preprocessing
 
 - Implemented __len__ and __getitem__ stubs
+
+## Jan 7, 2026
+- Implemented transcript loading logic
+- Tested with 3 sample participants
