@@ -9,3 +9,7 @@
 - Load transcript CSVs and concatenate Text column
 - Load audio with librosa at 16kHz
 - Cache feature vectors as .pt files
+
+## Transcript Format
+Columns: start_time, stop_time, speaker, value, Text
+Filter: speaker == 'Participant'
