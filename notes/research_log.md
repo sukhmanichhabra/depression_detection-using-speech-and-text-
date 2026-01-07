@@ -27,3 +27,6 @@
 ## Jan 7, 2026
 - Implemented transcript loading logic
 - Tested with 3 sample participants
+
+- Audio loading works with librosa
+- max_audio_sec env variable added for quick tests
