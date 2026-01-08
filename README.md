@@ -12,3 +12,13 @@ multimodal depression detection. We combine:
 
 ## Status
 > Work in progress — initial setup
+
+## Dataset
+
+The DAIC-WOZ dataset is used for training and evaluation.
+Participant audio (`.wav`), transcripts (`.csv`), and extracted
+features (OpenSMILE / OpenFace) are placed under `data/DAIC-WOZ/extracted/`.
+
+Split files:
+- `train_split_Depression_AVEC2017.csv`
+- `dev_split_Depression_AVEC2017.csv`
