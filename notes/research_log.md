@@ -30,3 +30,7 @@
 
 - Audio loading works with librosa
 - max_audio_sec env variable added for quick tests
+
+## Jan 8, 2026
+- Added DAIC-WOZ data layout documentation to README
+- Confirmed PHQ8_Binary label column works
