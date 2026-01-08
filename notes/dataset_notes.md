@@ -13,3 +13,8 @@
 ## Transcript Format
 Columns: start_time, stop_time, speaker, value, Text
 Filter: speaker == 'Participant'
+
+## Label Columns
+- PHQ8_Binary: 0/1 (primary)
+- PHQ_Score: continuous 0-24
+- PHQ8_Score: subset score
