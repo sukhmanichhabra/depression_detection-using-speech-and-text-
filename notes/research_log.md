@@ -34,3 +34,5 @@
 ## Jan 8, 2026
 - Added DAIC-WOZ data layout documentation to README
 - Confirmed PHQ8_Binary label column works
+
+- Dataset loader verified on sample batch
