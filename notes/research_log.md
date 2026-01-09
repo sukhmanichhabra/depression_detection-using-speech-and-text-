@@ -36,3 +36,7 @@
 - Confirmed PHQ8_Binary label column works
 
 - Dataset loader verified on sample batch
+
+## Jan 9, 2026
+- Added DAIC-WOZ coverage checklist
+- Planned feature extraction pipeline
