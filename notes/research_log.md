@@ -40,3 +40,5 @@
 ## Jan 9, 2026
 - Added DAIC-WOZ coverage checklist
 - Planned feature extraction pipeline
+
+- Feature loading strategy documented
