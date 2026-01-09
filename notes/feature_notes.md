@@ -8,3 +8,7 @@
 - AUs, head pose, gaze
 
 ## Decision: use all available CSVs in features/ dir
+
+## Feature Loading
+- Compute mean+std per column → stat vector
+- Concatenate all feature stat vectors
