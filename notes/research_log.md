@@ -42,3 +42,7 @@
 - Planned feature extraction pipeline
 
 - Feature loading strategy documented
+
+## Jan 12, 2026
+- Implemented _build_feature_schema in dataset_loader
+- Handles variable CSV columns gracefully
