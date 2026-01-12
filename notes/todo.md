@@ -18,3 +18,6 @@
 - [x] Plan feature extraction
 - [ ] Implement _build_feature_schema
 - [ ] Implement _load_feature_vector
+
+- [x] Implement _build_feature_schema
+- [x] Implement _load_feature_vector
