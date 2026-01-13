@@ -52,3 +52,5 @@
 ## Jan 13, 2026
 - Implemented SemanticGating module
 - Uses sigmoid gate on knowledge vector
+
+- SemanticGating unit test passes
