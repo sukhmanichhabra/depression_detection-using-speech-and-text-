@@ -48,3 +48,7 @@
 - Handles variable CSV columns gracefully
 
 - Feature caching implemented (saves .pt files)
+
+## Jan 13, 2026
+- Implemented SemanticGating module
+- Uses sigmoid gate on knowledge vector
