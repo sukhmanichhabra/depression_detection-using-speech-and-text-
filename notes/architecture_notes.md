@@ -12,3 +12,7 @@
 ## Fusion
 - Cross-attention: text queries, audio key/value
 - Mean pooling → MLP classifier
+
+## SemanticGating (SGCMG)
+gate = sigmoid(W * knowledge_vec)
+gated_seq = text_seq * gate
