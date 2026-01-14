@@ -54,3 +54,7 @@
 - Uses sigmoid gate on knowledge vector
 
 - SemanticGating unit test passes
+
+## Jan 14, 2026
+- Implemented BiasGuidedTensorAttention
+- Bias vector derived from mean of sequence
