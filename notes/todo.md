@@ -21,3 +21,6 @@
 
 - [x] Implement _build_feature_schema
 - [x] Implement _load_feature_vector
+
+- [x] Implement BG-TPA
+- [ ] Implement ETM
