@@ -16,3 +16,8 @@
 ## SemanticGating (SGCMG)
 gate = sigmoid(W * knowledge_vec)
 gated_seq = text_seq * gate
+
+## BG-TPA
+bias = mean(seq)
+attn_scores = softmax(seq @ bias.T / sqrt(H))
+output = attn_scores @ seq
