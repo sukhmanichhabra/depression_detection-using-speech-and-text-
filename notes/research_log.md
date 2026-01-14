@@ -58,3 +58,5 @@
 ## Jan 14, 2026
 - Implemented BiasGuidedTensorAttention
 - Bias vector derived from mean of sequence
+
+- BG-TPA shapes verified
