@@ -21,3 +21,8 @@ gated_seq = text_seq * gate
 bias = mean(seq)
 attn_scores = softmax(seq @ bias.T / sqrt(H))
 output = attn_scores @ seq
+
+## ETM (Emotion Trend Module)
+Input: audio_seq [B, T, H]
+Output: trend [B, H]
+Method: mean pool → linear → ReLU → linear
