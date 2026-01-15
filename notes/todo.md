@@ -24,3 +24,6 @@
 
 - [x] Implement BG-TPA
 - [ ] Implement ETM
+
+- [x] Implement ETM
+- [ ] Assemble full model
