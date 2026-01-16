@@ -27,3 +27,6 @@
 
 - [x] Implement ETM
 - [ ] Assemble full model
+
+- [x] Assemble model skeleton
+- [ ] Implement forward pass
