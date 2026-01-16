@@ -68,3 +68,5 @@
 ## Jan 16, 2026
 - Assembled DepressionPredictor skeleton
 - All components instantiated in __init__
+
+- Model parameters: ~12M (excl. ALBERT)
