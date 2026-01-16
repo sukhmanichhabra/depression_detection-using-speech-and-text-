@@ -64,3 +64,7 @@
 ## Jan 15, 2026
 - Implemented EmotionTrendModule
 - Linear projection of audio mean to trend vector
+
+## Jan 16, 2026
+- Assembled DepressionPredictor skeleton
+- All components instantiated in __init__
