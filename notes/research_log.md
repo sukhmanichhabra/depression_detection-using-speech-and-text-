@@ -70,3 +70,7 @@
 - All components instantiated in __init__
 
 - Model parameters: ~12M (excl. ALBERT)
+
+## Jan 19, 2026
+- Started implementing full forward pass
+- Text branch: ALBERT → SemanticGating working
