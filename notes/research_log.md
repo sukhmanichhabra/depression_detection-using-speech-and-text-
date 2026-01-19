@@ -74,3 +74,5 @@
 ## Jan 19, 2026
 - Started implementing full forward pass
 - Text branch: ALBERT → SemanticGating working
+
+- Audio branch: adaptive pooling → encoder implemented
