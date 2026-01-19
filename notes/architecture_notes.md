@@ -26,3 +26,10 @@ output = attn_scores @ seq
 Input: audio_seq [B, T, H]
 Output: trend [B, H]
 Method: mean pool → linear → ReLU → linear
+
+## Forward Pass Flow
+1. Text: input_ids → ALBERT → [B,L,H]
+2. CLS → SemanticGating → gated text
+3. Audio: wav → pool → encoder → BG-TPA + ETM
+4. Fuse: audio_trend added to gated text
+5. Cross-attn → mean pool → classifier
