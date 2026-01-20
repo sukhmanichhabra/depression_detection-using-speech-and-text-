@@ -30,3 +30,6 @@
 
 - [x] Assemble model skeleton
 - [ ] Implement forward pass
+
+- [x] Implement forward pass
+- [ ] Write training loop
