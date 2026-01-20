@@ -80,3 +80,5 @@
 ## Jan 20, 2026
 - Completed full forward pass
 - Cross-attention integrates text and audio
+
+- Forward pass test: dummy batch [2, 512] text, [2, 8000] audio → logits [2] ✅
