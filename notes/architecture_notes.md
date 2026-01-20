@@ -33,3 +33,9 @@ Method: mean pool → linear → ReLU → linear
 3. Audio: wav → pool → encoder → BG-TPA + ETM
 4. Fuse: audio_trend added to gated text
 5. Cross-attn → mean pool → classifier
+
+## Confirmed Shapes
+text_gated: [B, L, 768]
+audio_bias_attended: [B, 1, 768]
+attn_output: [B, L, 768]
+logits: [B]
