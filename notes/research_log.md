@@ -86,3 +86,5 @@
 ## Jan 21, 2026
 - Started training loop
 - Added device handling (CPU/CUDA)
+
+- Training loop skeleton: pad_collate, DataLoader setup
