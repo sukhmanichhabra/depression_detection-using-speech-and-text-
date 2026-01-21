@@ -82,3 +82,7 @@
 - Cross-attention integrates text and audio
 
 - Forward pass test: dummy batch [2, 512] text, [2, 8000] audio → logits [2] ✅
+
+## Jan 21, 2026
+- Started training loop
+- Added device handling (CPU/CUDA)
