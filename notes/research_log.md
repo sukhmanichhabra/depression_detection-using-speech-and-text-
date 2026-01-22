@@ -88,3 +88,7 @@
 - Added device handling (CPU/CUDA)
 
 - Training loop skeleton: pad_collate, DataLoader setup
+
+## Jan 22, 2026
+- Implemented full training loop with AUC tracking
+- Early stopping added (patience=3)
