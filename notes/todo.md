@@ -33,3 +33,6 @@
 
 - [x] Implement forward pass
 - [ ] Write training loop
+
+- [x] Write training loop
+- [ ] Write evaluation script
