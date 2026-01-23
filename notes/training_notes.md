@@ -10,3 +10,8 @@
 Monitor: val AUC
 Patience: 3 epochs
 Save: best_model.pt (atomic write)
+
+## Evaluation Metrics
+- Accuracy (sklearn)
+- AUC-ROC (sklearn)
+- BCEWithLogitsLoss for val loss
