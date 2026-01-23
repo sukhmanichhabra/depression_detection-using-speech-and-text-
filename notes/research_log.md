@@ -92,3 +92,7 @@
 ## Jan 22, 2026
 - Implemented full training loop with AUC tracking
 - Early stopping added (patience=3)
+
+## Jan 23, 2026
+- Added test.py evaluation script
+- Uses same pad_collate as training
