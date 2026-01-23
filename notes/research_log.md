@@ -96,3 +96,5 @@
 ## Jan 23, 2026
 - Added test.py evaluation script
 - Uses same pad_collate as training
+
+- test.py verified on toy batch
