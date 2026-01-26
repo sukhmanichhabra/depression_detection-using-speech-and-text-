@@ -98,3 +98,7 @@
 - Uses same pad_collate as training
 
 - test.py verified on toy batch
+
+## Jan 26, 2026
+- Added ARCHITECTURE.md with Mermaid diagram
+- Documented full data flow
