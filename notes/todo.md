@@ -36,3 +36,6 @@
 
 - [x] Write training loop
 - [ ] Write evaluation script
+
+- [x] Add ARCHITECTURE.md
+- [ ] Add NAP module
