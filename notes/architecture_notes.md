@@ -39,3 +39,7 @@ text_gated: [B, L, 768]
 audio_bias_attended: [B, 1, 768]
 attn_output: [B, L, 768]
 logits: [B]
+
+## Mermaid Diagram Status
+Added to ARCHITECTURE.md
+Covers: Tokenizer → ALBERT → SemanticGating → CrossAttn → Classifier
