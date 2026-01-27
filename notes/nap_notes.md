@@ -10,3 +10,9 @@
 ## Features
 - Differential Entropy per sub-band
 - Hjorth: activity, mobility, complexity
+
+## Pipeline
+1. Epoch raw audio into 250ms windows (50% overlap)
+2. Bandpass filter per sub-band
+3. Compute DE + Hjorth per epoch
+4. Stack features → Transformer encoder → NAP embedding
