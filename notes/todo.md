@@ -39,3 +39,6 @@
 
 - [x] Add ARCHITECTURE.md
 - [ ] Add NAP module
+
+- [x] Design NAP
+- [ ] Implement NAP
