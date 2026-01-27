@@ -102,3 +102,8 @@
 ## Jan 26, 2026
 - Added ARCHITECTURE.md with Mermaid diagram
 - Documented full data flow
+
+## Jan 27, 2026
+- Researched EEG-inspired audio features
+- DE (Differential Entropy) for 5 sub-bands
+- Hjorth parameters: activity, mobility, complexity
