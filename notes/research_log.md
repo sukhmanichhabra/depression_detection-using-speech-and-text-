@@ -107,3 +107,5 @@
 - Researched EEG-inspired audio features
 - DE (Differential Entropy) for 5 sub-bands
 - Hjorth parameters: activity, mobility, complexity
+
+- NAP pipeline design complete
