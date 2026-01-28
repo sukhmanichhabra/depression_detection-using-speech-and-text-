@@ -113,3 +113,5 @@
 ## Jan 28, 2026
 - Implemented NeuromimeticAcousticProcessor
 - DE computed via log(var) approximation
+
+- NAP forward pass: dummy [2, 32000] → [2, 768] ✅
