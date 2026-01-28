@@ -16,3 +16,8 @@
 2. Bandpass filter per sub-band
 3. Compute DE + Hjorth per epoch
 4. Stack features → Transformer encoder → NAP embedding
+
+## Implementation Details
+- Bandpass: scipy.signal.butter + sosfilt
+- Transformer: 2 layers, 4 heads
+- Output: [B, H] via mean pooling over epochs
