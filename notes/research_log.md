@@ -109,3 +109,7 @@
 - Hjorth parameters: activity, mobility, complexity
 
 - NAP pipeline design complete
+
+## Jan 28, 2026
+- Implemented NeuromimeticAcousticProcessor
+- DE computed via log(var) approximation
