@@ -42,3 +42,6 @@
 
 - [x] Design NAP
 - [ ] Implement NAP
+
+- [x] Implement NAP
+- [ ] Integrate NAP into model
