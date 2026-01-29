@@ -119,3 +119,5 @@
 ## Jan 29, 2026
 - Integrated NAP into DepressionPredictor
 - Added learned gate to fuse NAP + ETM
+
+- Full model with NAP: all shapes correct
