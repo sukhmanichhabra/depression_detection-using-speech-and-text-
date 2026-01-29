@@ -43,3 +43,7 @@ logits: [B]
 ## Mermaid Diagram Status
 Added to ARCHITECTURE.md
 Covers: Tokenizer → ALBERT → SemanticGating → CrossAttn → Classifier
+
+## NAP Fusion Gate
+gate = sigmoid(W * [audio_trend; nap_feat])
+fused = gate * nap_feat + (1-gate) * audio_trend
