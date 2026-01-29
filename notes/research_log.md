@@ -115,3 +115,7 @@
 - DE computed via log(var) approximation
 
 - NAP forward pass: dummy [2, 32000] → [2, 768] ✅
+
+## Jan 29, 2026
+- Integrated NAP into DepressionPredictor
+- Added learned gate to fuse NAP + ETM
