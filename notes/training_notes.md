@@ -15,3 +15,7 @@ Save: best_model.pt (atomic write)
 - Accuracy (sklearn)
 - AUC-ROC (sklearn)
 - BCEWithLogitsLoss for val loss
+
+## Smoke Test Results (Jan 30)
+- Loss on 1 batch: ~0.69 (expected for random init)
+- Gradient flow: all params receive gradients
