@@ -125,3 +125,5 @@
 ## Jan 30, 2026
 - Updated requirements.txt with numpy and scipy
 - Ran end-to-end smoke test on 2 samples
+
+- Week summary: NAP integration complete, smoke test passing
