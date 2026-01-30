@@ -121,3 +121,7 @@
 - Added learned gate to fuse NAP + ETM
 
 - Full model with NAP: all shapes correct
+
+## Jan 30, 2026
+- Updated requirements.txt with numpy and scipy
+- Ran end-to-end smoke test on 2 samples
