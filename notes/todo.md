@@ -45,3 +45,7 @@
 
 - [x] Implement NAP
 - [ ] Integrate NAP into model
+
+- [x] Integrate NAP
+- [x] Smoke test
+- [ ] Debug audio branch edge cases
