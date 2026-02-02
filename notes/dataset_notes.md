@@ -18,3 +18,8 @@ Filter: speaker == 'Participant'
 - PHQ8_Binary: 0/1 (primary)
 - PHQ_Score: continuous 0-24
 - PHQ8_Score: subset score
+
+## Edge Cases
+- Some participants have no audio: skip with warning
+- Mono vs stereo: librosa forces mono
+- Sample rate: resample to 16kHz always
