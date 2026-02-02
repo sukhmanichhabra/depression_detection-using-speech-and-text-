@@ -127,3 +127,7 @@
 - Ran end-to-end smoke test on 2 samples
 
 - Week summary: NAP integration complete, smoke test passing
+
+## Feb 2, 2026
+- Debugged missing audio file error
+- Added fallback with FileNotFoundError
