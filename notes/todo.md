@@ -49,3 +49,6 @@
 - [x] Integrate NAP
 - [x] Smoke test
 - [ ] Debug audio branch edge cases
+
+- [x] Fix audio file handling
+- [x] Dataset loader robust test
