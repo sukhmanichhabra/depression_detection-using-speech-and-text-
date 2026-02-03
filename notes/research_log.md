@@ -137,3 +137,5 @@
 ## Feb 3, 2026
 - Fixed missing audio file handling
 - Added _find_audio_path fallback logic
+
+- Dataset loader now robust to missing files
