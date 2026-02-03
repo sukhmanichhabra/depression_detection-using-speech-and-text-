@@ -133,3 +133,7 @@
 - Added fallback with FileNotFoundError
 
 - All audio edge cases handled gracefully
+
+## Feb 3, 2026
+- Fixed missing audio file handling
+- Added _find_audio_path fallback logic
