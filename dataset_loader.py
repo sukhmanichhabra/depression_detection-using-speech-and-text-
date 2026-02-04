@@ -227,5 +227,3 @@ class DepressionDataset(Dataset):
         feature_vec = torch.cat(vectors, dim=0) if vectors else torch.zeros(0, dtype=torch.float32)
         torch.save(feature_vec, cache_path)
         return feature_vec
-
-# Hotfix: handle missing audio files gracefully
