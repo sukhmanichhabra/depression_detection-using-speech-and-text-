@@ -139,3 +139,7 @@
 - Added _find_audio_path fallback logic
 
 - Dataset loader now robust to missing files
+
+## Feb 4, 2026
+- Refactored CSV feature schema builder
+- Now handles ; and , separated files
