@@ -12,3 +12,7 @@
 ## Feature Loading
 - Compute mean+std per column → stat vector
 - Concatenate all feature stat vectors
+
+## CSV Separator Detection
+- Count ';' vs ',' in header line
+- Auto-select correct separator
