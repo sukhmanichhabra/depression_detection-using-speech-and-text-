@@ -143,3 +143,5 @@
 ## Feb 4, 2026
 - Refactored CSV feature schema builder
 - Now handles ; and , separated files
+
+- Feature schema validated on full training set
