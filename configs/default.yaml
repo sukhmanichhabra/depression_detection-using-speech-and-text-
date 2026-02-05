@@ -1,0 +1,7 @@
+batch_size: 4
+num_epochs: 20
+lr: 1e-5
+patience: 3
+hidden_dim: 768
+sr: 16000
+max_audio_sec: 15
