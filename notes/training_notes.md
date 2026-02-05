@@ -19,3 +19,7 @@ Save: best_model.pt (atomic write)
 ## Smoke Test Results (Jan 30)
 - Loss on 1 batch: ~0.69 (expected for random init)
 - Gradient flow: all params receive gradients
+
+## Config System
+- configs/default.yaml: all hyperparameters
+- Plan: add argparse to train.py to load config
