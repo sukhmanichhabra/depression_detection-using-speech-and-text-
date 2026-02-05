@@ -145,3 +145,7 @@
 - Now handles ; and , separated files
 
 - Feature schema validated on full training set
+
+## Feb 5, 2026
+- Added configs/default.yaml for training hyperparameters
+- Makes it easy to experiment without editing Python
