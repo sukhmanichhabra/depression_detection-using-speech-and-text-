@@ -52,3 +52,6 @@
 
 - [x] Fix audio file handling
 - [x] Dataset loader robust test
+
+- [x] Add config YAML
+- [ ] Add argparse to train.py
