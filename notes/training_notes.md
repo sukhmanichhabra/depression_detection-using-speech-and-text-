@@ -23,3 +23,7 @@ Save: best_model.pt (atomic write)
 ## Config System
 - configs/default.yaml: all hyperparameters
 - Plan: add argparse to train.py to load config
+
+## Reproducibility
+set_seed(42) called before any torch operations.
+Total trainable params: ~2.1M (excl ALBERT)
