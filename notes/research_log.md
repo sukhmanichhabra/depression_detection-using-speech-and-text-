@@ -149,3 +149,7 @@
 ## Feb 5, 2026
 - Added configs/default.yaml for training hyperparameters
 - Makes it easy to experiment without editing Python
+
+## Feb 6, 2026
+- Added utils.py with set_seed and count_parameters
+- Reproducibility: seed=42 everywhere
