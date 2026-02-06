@@ -153,3 +153,5 @@
 ## Feb 6, 2026
 - Added utils.py with set_seed and count_parameters
 - Reproducibility: seed=42 everywhere
+
+- Reproducibility confirmed
