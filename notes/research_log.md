@@ -155,3 +155,7 @@
 - Reproducibility: seed=42 everywhere
 
 - Reproducibility confirmed
+
+## Feb 9, 2026
+- Started hyperparameter sweep planning
+- Grid: lr in {1e-5, 5e-5}, hidden in {512, 768}, bs in {2, 4}
