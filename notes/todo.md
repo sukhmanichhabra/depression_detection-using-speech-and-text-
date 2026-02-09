@@ -55,3 +55,7 @@
 
 - [x] Add config YAML
 - [ ] Add argparse to train.py
+
+- [x] Plan sweep
+- [ ] Run sweep
+- [ ] Analyze results
