@@ -165,3 +165,5 @@
 ## Feb 10, 2026
 - Ran hyperparameter sweep
 - Best config: lr=1e-5, hidden=768, bs=4
+
+- Best hyperparameters identified
