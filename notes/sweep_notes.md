@@ -8,3 +8,10 @@
 
 ## Metric: val AUC
 ## Hardware: MacBook Pro M2
+
+## Results Summary
+| lr | hidden | bs | val_auc |
+|----|--------|----|---------|
+| 1e-5 | 768 | 4 | 0.81 | ← best
+| 1e-5 | 768 | 2 | 0.78 |
+| 5e-5 | 768 | 4 | 0.76 |
