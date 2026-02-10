@@ -161,3 +161,7 @@
 - Grid: lr in {1e-5, 5e-5}, hidden in {512, 768}, bs in {2, 4}
 
 - Sweep script written (sweep.py)
+
+## Feb 10, 2026
+- Ran hyperparameter sweep
+- Best config: lr=1e-5, hidden=768, bs=4
