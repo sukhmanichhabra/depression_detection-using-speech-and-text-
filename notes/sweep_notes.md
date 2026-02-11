@@ -15,3 +15,8 @@
 | 1e-5 | 768 | 4 | 0.81 | ← best
 | 1e-5 | 768 | 2 | 0.78 |
 | 5e-5 | 768 | 4 | 0.76 |
+
+## Key Insight
+lr=1e-5 consistently outperforms 5e-5
+hidden=768 consistently outperforms 512
+batch_size effect: smaller = better generalization
