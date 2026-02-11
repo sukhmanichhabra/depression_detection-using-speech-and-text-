@@ -167,3 +167,7 @@
 - Best config: lr=1e-5, hidden=768, bs=4
 
 - Best hyperparameters identified
+
+## Feb 11, 2026
+- Updated sweep_results.csv with all results
+- Plotted AUC vs lr (manual inspection)
