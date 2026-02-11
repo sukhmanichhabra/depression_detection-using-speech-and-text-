@@ -27,3 +27,6 @@ Save: best_model.pt (atomic write)
 ## Reproducibility
 set_seed(42) called before any torch operations.
 Total trainable params: ~2.1M (excl ALBERT)
+
+## Adopted Hyperparameters (from sweep)
+lr=1e-5, hidden=768, bs=4, patience=3
