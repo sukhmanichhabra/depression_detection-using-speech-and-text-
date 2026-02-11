@@ -171,3 +171,5 @@
 ## Feb 11, 2026
 - Updated sweep_results.csv with all results
 - Plotted AUC vs lr (manual inspection)
+
+- sweep_results.csv added to repo
