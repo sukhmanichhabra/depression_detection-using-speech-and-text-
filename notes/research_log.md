@@ -173,3 +173,7 @@
 - Plotted AUC vs lr (manual inspection)
 
 - sweep_results.csv added to repo
+
+## Feb 12, 2026
+- Started ablation study
+- Testing each component in isolation
