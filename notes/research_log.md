@@ -177,3 +177,5 @@
 ## Feb 12, 2026
 - Started ablation study
 - Testing each component in isolation
+
+- Ablation results: NAP adds strongest boost (+4%)
