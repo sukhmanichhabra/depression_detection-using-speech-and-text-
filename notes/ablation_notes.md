@@ -8,3 +8,8 @@
 5. + BG-TPA
 6. + ETM
 7. Full model (+ NAP)
+
+## Key Finding
+NAP contributes the most single improvement: +4% AUC
+SemanticGating second: +4%
+BG-TPA and ETM: +2% each
