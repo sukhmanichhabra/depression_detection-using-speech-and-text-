@@ -179,3 +179,7 @@
 - Testing each component in isolation
 
 - Ablation results: NAP adds strongest boost (+4%)
+
+## Feb 13, 2026
+- Updated README with results table
+- Also updated ablation.md in repo
