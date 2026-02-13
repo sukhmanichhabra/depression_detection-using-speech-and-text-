@@ -59,3 +59,6 @@
 - [x] Plan sweep
 - [ ] Run sweep
 - [ ] Analyze results
+
+- [x] Ablation study
+- [ ] Add visualization helpers
