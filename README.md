@@ -22,3 +22,11 @@ features (OpenSMILE / OpenFace) are placed under `data/DAIC-WOZ/extracted/`.
 Split files:
 - `train_split_Depression_AVEC2017.csv`
 - `dev_split_Depression_AVEC2017.csv`
+
+## Results
+| Model                     | Val AUC |
+|---------------------------|---------|
+| Text only                 | 0.67    |
+| Audio only                | 0.63    |
+| Multimodal (no gating)    | 0.72    |
+| SBT-Net (full)            | **0.84**|
