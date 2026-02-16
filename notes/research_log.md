@@ -189,3 +189,5 @@
 ## Feb 16, 2026
 - Started visualization module
 - plot_training_curves and plot_confusion_matrix
+
+- Visualization module working on toy run
