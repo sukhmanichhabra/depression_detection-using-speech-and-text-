@@ -30,3 +30,7 @@ Total trainable params: ~2.1M (excl ALBERT)
 
 ## Adopted Hyperparameters (from sweep)
 lr=1e-5, hidden=768, bs=4, patience=3
+
+## Logging
+- MetricsLogger writes training_log.csv each epoch
+- Allows post-hoc plotting
