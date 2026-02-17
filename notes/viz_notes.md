@@ -6,3 +6,7 @@
 3. Confusion matrix
 4. ROC curve
 5. Feature importance (SHAP — future work)
+
+## MetricsLogger
+Appends per-epoch rows to training_log.csv
+Columns: epoch, train_loss, val_loss, train_auc, val_auc
