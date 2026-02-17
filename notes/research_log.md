@@ -191,3 +191,7 @@
 - plot_training_curves and plot_confusion_matrix
 
 - Visualization module working on toy run
+
+## Feb 17, 2026
+- Added visualize.py to repo
+- Added MetricsLogger (CSV-based)
