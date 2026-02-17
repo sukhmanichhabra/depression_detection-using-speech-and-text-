@@ -195,3 +195,5 @@
 ## Feb 17, 2026
 - Added visualize.py to repo
 - Added MetricsLogger (CSV-based)
+
+- logger.py and visualize.py committed
