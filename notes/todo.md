@@ -62,3 +62,7 @@
 
 - [x] Ablation study
 - [ ] Add visualization helpers
+
+- [x] Add visualization
+- [x] Add metrics logger
+- [ ] Integrate logger into train.py
