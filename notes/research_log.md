@@ -197,3 +197,7 @@
 - Added MetricsLogger (CSV-based)
 
 - logger.py and visualize.py committed
+
+## Feb 18, 2026
+- Integrated logger into training plan
+- Will be connected to train.py in next PR
