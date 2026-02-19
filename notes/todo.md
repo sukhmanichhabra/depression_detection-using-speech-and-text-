@@ -66,3 +66,6 @@
 - [x] Add visualization
 - [x] Add metrics logger
 - [ ] Integrate logger into train.py
+
+- [ ] Write inference.py
+- [ ] Test on held-out sample
