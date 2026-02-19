@@ -203,3 +203,7 @@
 - Will be connected to train.py in next PR
 
 - Logger integration plan documented
+
+## Feb 19, 2026
+- Planned inference pipeline
+- Single-file inference with saved checkpoint
