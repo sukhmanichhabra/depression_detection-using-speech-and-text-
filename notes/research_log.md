@@ -207,3 +207,5 @@
 ## Feb 19, 2026
 - Planned inference pipeline
 - Single-file inference with saved checkpoint
+
+- Inference pipeline design complete
