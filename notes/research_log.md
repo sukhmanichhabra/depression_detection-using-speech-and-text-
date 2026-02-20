@@ -209,3 +209,7 @@
 - Single-file inference with saved checkpoint
 
 - Inference pipeline design complete
+
+## Feb 20, 2026
+- Implemented inference.py
+- Tested on 1 held-out sample
