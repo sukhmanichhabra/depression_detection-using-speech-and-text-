@@ -213,3 +213,5 @@
 ## Feb 20, 2026
 - Implemented inference.py
 - Tested on 1 held-out sample
+
+- inference.py working on held-out sample
