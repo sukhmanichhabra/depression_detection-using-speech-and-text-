@@ -6,3 +6,8 @@
 3. Load audio via librosa
 4. Forward pass
 5. sigmoid → probability → label
+
+## Usage
+python inference.py audio.wav 'transcript text'
+## Output
+{'probability': 0.23, 'prediction': 'Non-depressed'}
