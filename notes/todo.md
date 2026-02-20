@@ -69,3 +69,6 @@
 
 - [ ] Write inference.py
 - [ ] Test on held-out sample
+
+- [x] Write inference.py
+- [x] Test on held-out sample
