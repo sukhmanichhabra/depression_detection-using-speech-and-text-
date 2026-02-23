@@ -219,3 +219,5 @@
 ## Feb 23, 2026
 - Designed cross-validation framework
 - Stratified k-fold to handle class imbalance
+
+- cross_val.py skeleton written
