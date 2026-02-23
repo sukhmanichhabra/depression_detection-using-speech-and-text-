@@ -215,3 +215,7 @@
 - Tested on 1 held-out sample
 
 - inference.py working on held-out sample
+
+## Feb 23, 2026
+- Designed cross-validation framework
+- Stratified k-fold to handle class imbalance
