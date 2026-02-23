@@ -72,3 +72,6 @@
 
 - [x] Write inference.py
 - [x] Test on held-out sample
+
+- [ ] Write cross_val.py
+- [ ] Run 5-fold CV
