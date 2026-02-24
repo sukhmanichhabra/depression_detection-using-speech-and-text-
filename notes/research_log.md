@@ -225,3 +225,5 @@
 ## Feb 24, 2026
 - Implemented cross_val.py
 - Framework ready; actual training per fold is placeholder
+
+- cross_val.py committed
