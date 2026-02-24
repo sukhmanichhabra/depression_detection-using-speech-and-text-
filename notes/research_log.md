@@ -221,3 +221,7 @@
 - Stratified k-fold to handle class imbalance
 
 - cross_val.py skeleton written
+
+## Feb 24, 2026
+- Implemented cross_val.py
+- Framework ready; actual training per fold is placeholder
