@@ -7,3 +7,7 @@
 
 ## Expected
 ~85 train / 21 val per fold
+
+## Implementation
+Subset + DataLoader per fold
+TODO: call train_one_epoch + evaluate per fold
