@@ -227,3 +227,7 @@
 - Framework ready; actual training per fold is placeholder
 
 - cross_val.py committed
+
+## Feb 25, 2026
+- Updated README with usage instructions
+- Added training, inference, cross-val commands
