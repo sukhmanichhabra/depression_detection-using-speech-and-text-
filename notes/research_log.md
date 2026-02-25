@@ -231,3 +231,5 @@
 ## Feb 25, 2026
 - Updated README with usage instructions
 - Added training, inference, cross-val commands
+
+- README now has complete usage guide
