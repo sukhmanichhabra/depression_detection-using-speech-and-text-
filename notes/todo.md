@@ -75,3 +75,7 @@
 
 - [ ] Write cross_val.py
 - [ ] Run 5-fold CV
+
+- [x] cross_val.py
+- [x] Update README usage
+- [ ] Add preprocess utilities
