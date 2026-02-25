@@ -10,3 +10,8 @@
 ## MetricsLogger
 Appends per-epoch rows to training_log.csv
 Columns: epoch, train_loss, val_loss, train_auc, val_auc
+
+## Future Visualization
+- t-SNE of learned embeddings
+- Attention weight heatmap
+- PHQ-8 score regression plot
