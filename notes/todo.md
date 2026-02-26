@@ -79,3 +79,7 @@
 - [x] cross_val.py
 - [x] Update README usage
 - [ ] Add preprocess utilities
+
+- [ ] Add type hints to dataset_loader
+- [ ] Add preprocess module
+- [ ] Add augmentation module
