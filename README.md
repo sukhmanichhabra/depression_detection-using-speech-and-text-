@@ -30,3 +30,10 @@ Split files:
 | Audio only                | 0.63    |
 | Multimodal (no gating)    | 0.72    |
 | SBT-Net (full)            | **0.84**|
+
+## Usage
+```bash
+python train.py          # training
+python inference.py path/to/audio.wav "text"   # inference
+python cross_val.py      # cross-validation
+```
