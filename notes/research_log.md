@@ -233,3 +233,7 @@
 - Added training, inference, cross-val commands
 
 - README now has complete usage guide
+
+## Feb 26, 2026
+- Reviewed all code for consistency
+- Fixed minor style issues
