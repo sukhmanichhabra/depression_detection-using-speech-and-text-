@@ -39,3 +39,9 @@ lr=1e-5, hidden=768, bs=4, patience=3
 1. Instantiate MetricsLogger in main()
 2. Call logger.log() after each epoch
 3. Call plot_training_curves() at end of training
+
+## Weekly Progress (Feb 23-27)
+✅ inference.py
+✅ cross_val.py
+✅ README usage
+TODO: preprocessing, augmentation
