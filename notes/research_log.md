@@ -243,3 +243,5 @@
 ## Feb 27, 2026
 - Week summary: inference + cross-val complete
 - Next: preprocessing and augmentation utilities
+
+- End of week: good progress on evaluation pipeline
