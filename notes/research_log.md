@@ -239,3 +239,7 @@
 - Fixed minor style issues
 
 - Code review complete; minor improvements noted
+
+## Feb 27, 2026
+- Week summary: inference + cross-val complete
+- Next: preprocessing and augmentation utilities
