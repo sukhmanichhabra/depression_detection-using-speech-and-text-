@@ -248,3 +248,5 @@
 
 ## Mar 2, 2026
 - Added preprocess.py: normalize, MFCC, mel-spec, trim
+
+- preprocess.py committed and tested
