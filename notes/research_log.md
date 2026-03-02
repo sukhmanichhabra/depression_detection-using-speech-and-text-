@@ -245,3 +245,6 @@
 - Next: preprocessing and augmentation utilities
 
 - End of week: good progress on evaluation pipeline
+
+## Mar 2, 2026
+- Added preprocess.py: normalize, MFCC, mel-spec, trim
