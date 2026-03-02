@@ -16,3 +16,9 @@
 ## CSV Separator Detection
 - Count ';' vs ',' in header line
 - Auto-select correct separator
+
+## Preprocessing Functions
+- normalize_audio: peak norm to [-1,1]
+- extract_mfcc: librosa MFCC (n=40)
+- extract_melspectrogram: log mel (128 bins)
+- trim_silence: librosa trim (top_db=20)
