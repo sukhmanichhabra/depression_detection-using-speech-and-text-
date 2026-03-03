@@ -83,3 +83,7 @@
 - [ ] Add type hints to dataset_loader
 - [ ] Add preprocess module
 - [ ] Add augmentation module
+
+- [x] preprocess.py
+- [x] augment.py
+- [ ] full metrics module
