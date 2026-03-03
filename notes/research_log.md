@@ -250,3 +250,7 @@
 - Added preprocess.py: normalize, MFCC, mel-spec, trim
 
 - preprocess.py committed and tested
+
+## Mar 3, 2026
+- Added augment.py: noise, time-stretch, pitch-shift
+- random_augment applies one at random
