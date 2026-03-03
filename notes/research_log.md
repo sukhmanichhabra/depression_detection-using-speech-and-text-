@@ -254,3 +254,5 @@
 ## Mar 3, 2026
 - Added augment.py: noise, time-stretch, pitch-shift
 - random_augment applies one at random
+
+- augment.py committed and tested
