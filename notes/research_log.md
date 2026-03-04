@@ -260,3 +260,5 @@
 ## Mar 4, 2026
 - Reviewed model for potential improvements
 - Considered adding LayerNorm before classifier
+
+- LayerNorm plan documented
