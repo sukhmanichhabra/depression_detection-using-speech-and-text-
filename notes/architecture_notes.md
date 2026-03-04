@@ -47,3 +47,7 @@ Covers: Tokenizer → ALBERT → SemanticGating → CrossAttn → Classifier
 ## NAP Fusion Gate
 gate = sigmoid(W * [audio_trend; nap_feat])
 fused = gate * nap_feat + (1-gate) * audio_trend
+
+## Potential Improvement: LayerNorm
+Adding LayerNorm before classifier MLP may stabilize training.
+Plan: test with and without.
