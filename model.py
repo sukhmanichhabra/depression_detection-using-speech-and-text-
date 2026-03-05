@@ -149,3 +149,4 @@ class DepressionPredictor(nn.Module):
         pooled = attn_output.mean(dim=1)               # [B, H]
         logits = self.classifier(pooled).squeeze(1)    # [B]
         return logits
+# v1.0 finalization: layernorm and csv branch retained
