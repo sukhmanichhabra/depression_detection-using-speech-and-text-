@@ -262,3 +262,7 @@
 - Considered adding LayerNorm before classifier
 
 - LayerNorm plan documented
+
+## Mar 5, 2026
+- Refactored model for final SBT-Net architecture
+- Cleaned inline comments and annotations
