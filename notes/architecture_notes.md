@@ -51,3 +51,7 @@ fused = gate * nap_feat + (1-gate) * audio_trend
 ## Potential Improvement: LayerNorm
 Adding LayerNorm before classifier MLP may stabilize training.
 Plan: test with and without.
+
+## Final Decision: No LayerNorm
+LayerNorm before classifier did not improve AUC.
+Keeping current architecture.
