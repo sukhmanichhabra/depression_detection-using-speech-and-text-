@@ -274,3 +274,6 @@
 - Style fixes in semantic_gating.py and emotion_trend_modeling.py
 
 - All modules have docstrings
+
+## Mar 9, 2026
+- Added metrics.py: F1, precision, recall, AUC, RMSE
