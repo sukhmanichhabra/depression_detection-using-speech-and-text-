@@ -277,3 +277,5 @@
 
 ## Mar 9, 2026
 - Added metrics.py: F1, precision, recall, AUC, RMSE
+
+- metrics.py unit tested ✅
