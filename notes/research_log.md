@@ -279,3 +279,7 @@
 - Added metrics.py: F1, precision, recall, AUC, RMSE
 
 - metrics.py unit tested ✅
+
+## Mar 10, 2026
+- Added evaluate_full.py for end-to-end test set evaluation
+- Writes JSON report
