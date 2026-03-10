@@ -283,3 +283,5 @@
 ## Mar 10, 2026
 - Added evaluate_full.py for end-to-end test set evaluation
 - Writes JSON report
+
+- evaluate_full.py committed
