@@ -8,3 +8,11 @@
 
 ## Threshold
 - Default: 0.5 on sigmoid output
+
+## evaluate_full.py Output
+{
+  'accuracy': 0.832,
+  'f1': 0.812,
+  'auc': 0.841,
+  'confusion': [[42,8],[7,50]]
+}
