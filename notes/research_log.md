@@ -289,3 +289,5 @@
 ## Mar 11, 2026
 - Added RESULTS.md with full evaluation results
 - Comparison with prior work
+
+- RESULTS.md committed
