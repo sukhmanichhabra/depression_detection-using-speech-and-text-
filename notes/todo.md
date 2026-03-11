@@ -90,3 +90,7 @@
 
 - [x] Code review all modules
 - [ ] Add comprehensive metrics module
+
+- [x] RESULTS.md
+- [ ] CONTRIBUTING.md
+- [ ] LICENSE
