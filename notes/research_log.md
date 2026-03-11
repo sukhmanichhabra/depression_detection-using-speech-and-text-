@@ -285,3 +285,7 @@
 - Writes JSON report
 
 - evaluate_full.py committed
+
+## Mar 11, 2026
+- Added RESULTS.md with full evaluation results
+- Comparison with prior work
