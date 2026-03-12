@@ -291,3 +291,7 @@
 - Comparison with prior work
 
 - RESULTS.md committed
+
+## Mar 12, 2026
+- Statistical significance testing
+- McNemar test vs BERT+LSTM baseline
