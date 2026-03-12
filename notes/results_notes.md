@@ -7,3 +7,7 @@ SBT-Net outperforms:
 
 ## Statistical Significance
 Plan: compute McNemar test vs best baseline
+
+## McNemar Test (SBT-Net vs BERT+LSTM)
+p-value: 0.032 (< 0.05)
+Conclusion: improvement is statistically significant
