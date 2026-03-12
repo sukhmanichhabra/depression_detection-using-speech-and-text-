@@ -295,3 +295,5 @@
 ## Mar 12, 2026
 - Statistical significance testing
 - McNemar test vs BERT+LSTM baseline
+
+- Statistical significance confirmed (p<0.05)
