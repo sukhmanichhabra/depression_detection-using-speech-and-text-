@@ -11,3 +11,9 @@ Plan: compute McNemar test vs best baseline
 ## McNemar Test (SBT-Net vs BERT+LSTM)
 p-value: 0.032 (< 0.05)
 Conclusion: improvement is statistically significant
+
+## Error Analysis
+## False Negatives (most common)
+- Mild depression + neutral speech tone
+- Short interviews < 5 minutes
+## Mitigation: text features compensate for flat audio
