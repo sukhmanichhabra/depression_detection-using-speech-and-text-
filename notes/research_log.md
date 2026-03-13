@@ -297,3 +297,7 @@
 - McNemar test vs BERT+LSTM baseline
 
 - Statistical significance confirmed (p<0.05)
+
+## Mar 13, 2026
+- Error analysis: common misclassifications
+- Depressed patients with neutral speech misclassified as non-depressed
