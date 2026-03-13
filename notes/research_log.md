@@ -301,3 +301,5 @@
 ## Mar 13, 2026
 - Error analysis: common misclassifications
 - Depressed patients with neutral speech misclassified as non-depressed
+
+- Error analysis documented
