@@ -303,3 +303,7 @@
 - Depressed patients with neutral speech misclassified as non-depressed
 
 - Error analysis documented
+
+## Mar 16, 2026
+- Added CONTRIBUTING.md
+- Documented setup guide and code style
