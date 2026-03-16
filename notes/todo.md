@@ -94,3 +94,7 @@
 - [x] RESULTS.md
 - [ ] CONTRIBUTING.md
 - [ ] LICENSE
+
+- [x] CONTRIBUTING.md
+- [ ] LICENSE
+- [ ] CI workflow
