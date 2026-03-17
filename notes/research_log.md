@@ -313,3 +313,5 @@
 ## Mar 17, 2026
 - Added MIT License
 - Prepared repo for public release
+
+- License and contributing guide ready
