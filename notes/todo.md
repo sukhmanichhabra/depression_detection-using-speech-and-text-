@@ -98,3 +98,6 @@
 - [x] CONTRIBUTING.md
 - [ ] LICENSE
 - [ ] CI workflow
+
+- [x] LICENSE
+- [ ] GitHub Actions CI
