@@ -17,3 +17,8 @@ Conclusion: improvement is statistically significant
 - Mild depression + neutral speech tone
 - Short interviews < 5 minutes
 ## Mitigation: text features compensate for flat audio
+
+## Paper Draft Status
+Section 1 (Intro): ✅
+Section 3 (Model): in progress
+Section 4 (Experiments): in progress
