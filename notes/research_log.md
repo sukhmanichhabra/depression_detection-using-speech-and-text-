@@ -309,3 +309,7 @@
 - Documented setup guide and code style
 
 - CONTRIBUTING.md committed
+
+## Mar 17, 2026
+- Added MIT License
+- Prepared repo for public release
