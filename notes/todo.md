@@ -101,3 +101,6 @@
 
 - [x] LICENSE
 - [ ] GitHub Actions CI
+
+- [x] GitHub Actions CI
+- [ ] Final README polish
