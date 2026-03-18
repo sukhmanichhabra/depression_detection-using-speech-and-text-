@@ -315,3 +315,7 @@
 - Prepared repo for public release
 
 - License and contributing guide ready
+
+## Mar 18, 2026
+- Added GitHub Actions lint workflow
+- flake8 runs on push to main
