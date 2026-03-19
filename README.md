@@ -37,3 +37,17 @@ python train.py          # training
 python inference.py path/to/audio.wav "text"   # inference
 python cross_val.py      # cross-validation
 ```
+
+## Model Architecture
+
+```
+Audio WAV + Transcript Text
+    |               |
+ NAP (DE+Hjorth)  ALBERT
+    |               |
+ Gate fusion    SemanticGating
+    |_______________| 
+        Cross-Attention
+            |
+        Classifier → Depression Score
+```
