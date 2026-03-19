@@ -321,3 +321,7 @@
 - flake8 runs on push to main
 
 - GitHub Actions workflow added
+
+## Mar 19, 2026
+- Updated README with ASCII arch diagram
+- Added citation block
