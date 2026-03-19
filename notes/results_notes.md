@@ -22,3 +22,7 @@ Conclusion: improvement is statistically significant
 Section 1 (Intro): ✅
 Section 3 (Model): in progress
 Section 4 (Experiments): in progress
+
+## Citation Format
+BibTeX added to README.
+ArXiv preprint planned for April.
