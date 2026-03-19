@@ -104,3 +104,6 @@
 
 - [x] GitHub Actions CI
 - [ ] Final README polish
+
+- [x] README architecture diagram
+- [x] Citation block
