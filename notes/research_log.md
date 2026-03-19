@@ -325,3 +325,5 @@
 ## Mar 19, 2026
 - Updated README with ASCII arch diagram
 - Added citation block
+
+- README now has complete model description
