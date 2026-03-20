@@ -327,3 +327,7 @@
 - Added citation block
 
 - README now has complete model description
+
+## Mar 20, 2026
+- Pinned all dependency versions in requirements.txt
+- Verified on clean venv install
