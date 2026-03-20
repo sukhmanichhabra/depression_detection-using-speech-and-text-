@@ -107,3 +107,6 @@
 
 - [x] README architecture diagram
 - [x] Citation block
+
+- [x] Pin requirements
+- [x] Clean install test
