@@ -335,3 +335,6 @@
 - Clean install test: all imports work ✅
 
 - End of week: repo ready for final review
+
+## Mar 23, 2026
+- Finalized ARCHITECTURE.md with NAP and CSV branch docs
