@@ -338,3 +338,5 @@
 
 ## Mar 23, 2026
 - Finalized ARCHITECTURE.md with NAP and CSV branch docs
+
+- ARCHITECTURE.md updated and committed
