@@ -55,3 +55,11 @@ Plan: test with and without.
 ## Final Decision: No LayerNorm
 LayerNorm before classifier did not improve AUC.
 Keeping current architecture.
+
+## Final Architecture (v1.0)
+1. ALBERT text encoder + SemanticGating
+2. Audio MLP + BG-TPA + ETM
+3. NAP (DE+Hjorth, 5 sub-bands)
+4. Gate fusion: NAP + ETM
+5. Optional: CSV feature branch
+6. Cross-attention + classifier
