@@ -75,3 +75,9 @@ graph LR
 
 ---
 Generated from code inspection on 2026-05-22.
+
+## Update (March 2026)
+Architecture now includes:
+- **NeuromimeticAcousticProcessor (NAP)**: 5 EEG-inspired sub-bands, DE + Hjorth Parameters
+- **Gating fusion**: learned gate combining NAP features with Emotion Trend
+- **CSV feature branch**: optional OpenSMILE/OpenFace feature fusion
