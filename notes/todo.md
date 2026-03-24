@@ -110,3 +110,6 @@
 
 - [x] Pin requirements
 - [x] Clean install test
+
+- [x] Final model.py cleanup
+- [ ] Final train.py cleanup
