@@ -350,3 +350,5 @@
 ## Mar 25, 2026
 - Final train.py cleanup
 - Atomic model save verified
+
+- Final training run: val_auc=0.841 at epoch 10
