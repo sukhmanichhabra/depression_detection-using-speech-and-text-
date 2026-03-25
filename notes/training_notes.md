@@ -45,3 +45,8 @@ lr=1e-5, hidden=768, bs=4, patience=3
 ✅ cross_val.py
 ✅ README usage
 TODO: preprocessing, augmentation
+
+## Final Training Config
+lr=1e-5, hidden=768, bs=4, patience=3
+Atomic save: yes (os.replace)
+Epochs: 20 max
