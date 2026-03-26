@@ -113,3 +113,6 @@
 
 - [x] Final model.py cleanup
 - [ ] Final train.py cleanup
+
+- [x] v1.0 release prep
+- [x] Release notes written
