@@ -352,3 +352,7 @@
 - Atomic model save verified
 
 - Final training run: val_auc=0.841 at epoch 10
+
+## Mar 26, 2026
+- v1.0 release preparation
+- All scripts finalized
