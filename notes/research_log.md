@@ -358,3 +358,5 @@
 - All scripts finalized
 
 - Release notes written
+
+- v1.0 is ready. Submitting BTP report tomorrow.
