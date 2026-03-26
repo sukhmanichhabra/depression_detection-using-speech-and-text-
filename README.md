@@ -51,3 +51,6 @@ Audio WAV + Transcript Text
             |
         Classifier → Depression Score
 ```
+
+---
+*SBT-Net v1.0 — BTP Research Project, 2026*
