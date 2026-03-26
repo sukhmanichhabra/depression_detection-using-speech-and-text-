@@ -356,3 +356,5 @@
 ## Mar 26, 2026
 - v1.0 release preparation
 - All scripts finalized
+
+- Release notes written
