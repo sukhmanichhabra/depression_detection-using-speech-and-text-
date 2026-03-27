@@ -1,0 +1,24 @@
+[flake8]
+max-line-length = 120
+exclude =
+    .venv,
+    __pycache__,
+    .git
+# E221: multiple spaces before operator — used intentionally for aligned assignments
+# E402: module level import not at top — warnings.filterwarnings must come first in train.py
+# W292: no newline at end of file — tolerated in source files copied verbatim
+per-file-ignores =
+    train.py: E402, E303
+    model.py: E221
+    neuromimetic_acoustic.py: E221, E127, E261
+    test.py: E302, E305
+    semantic_gating.py: F401, E302
+    emotion_trend_modeling.py: F401
+    bias_tensor_attention.py: W292
+    dataset_loader.py: W292
+    semantic_gating.py: W292
+    emotion_trend_modeling.py: W292
+    model.py: W292
+    neuromimetic_acoustic.py: W292
+    test.py: W292
+    train.py: E305

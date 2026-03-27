@@ -27,7 +27,6 @@ def pad_collate(batch):
     return torch.stack(ids), torch.stack(masks), wavs, feats, torch.stack(labels)
 
 
-
 # 验证函数
 def evaluate(model, loader, criterion, device):
     model.eval()
@@ -144,6 +143,7 @@ def main():
             if counter >= patience:
                 print("🛑 Early stopping triggered.")
                 break
+
 
 if __name__ == '__main__':
     main()
