@@ -360,3 +360,7 @@
 - Release notes written
 
 - v1.0 is ready. Submitting BTP report tomorrow.
+
+## Mar 27, 2026
+- Fixed all flake8 lint errors
+- CI now passes
