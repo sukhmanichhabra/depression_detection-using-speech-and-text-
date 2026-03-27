@@ -366,3 +366,5 @@
 - CI now passes
 
 - Lint fixed, CI green
+
+- BTP research phase complete ✅
